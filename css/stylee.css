@@ -1,13 +1,13 @@
 
 :root {
-    --primary-color: #0f172a;
-    --primary-light: #1e293b;
-    --accent-color: #f59e0b;
-    --accent-hover: #d97706;
-    --text-color: #475569;
-    --light-bg: #f8fafc;
+    --primary-color: #102A43;
+    --primary-light: #1E3A5F;
+    --accent-color: #FFC107;
+    --accent-hover: #E0A800;
+    --text-color: #334155;
+    --light-bg: #F1F5F9;
     --white: #ffffff;
-    --border-color: #e2e8f0;
+    --border-color: #D8E1EA;
 }
 
 * {
@@ -69,7 +69,7 @@ a {
 .btn-secondary {
     background-color: transparent;
     color: var(--white);
-    border: 2px solid rgba(255,255,255,0.7);
+    border: 2px solid rgba(255, 255, 255, 0.7);
 }
 
 .btn-secondary:hover {
@@ -105,7 +105,7 @@ a {
 }
 
 .logo h2 {
-    color: var(--accent-color);
+    color: var(--primary-color);
     font-size: 1.5rem;
     font-weight: 800;
 }
@@ -130,8 +130,8 @@ a {
 .hero {
     background: linear-gradient(
         120deg,
-        #0f172a,
-        #172554
+        #102A43,
+        #1E3A5F
     );
     color: var(--white);
     padding: 100px 0;
@@ -329,7 +329,7 @@ a {
 }
 
 .tabela-precos tbody tr:hover {
-    background-color: #fff7e8;
+    background-color: #FFF8E1;
 }
 
 .tabela-precos tbody tr:last-child td {
@@ -438,15 +438,11 @@ a {
     margin-top: 12px;
 }
 
-/* =========================================
-   9. CONTATO
-========================================= */
-
 .cta-section {
     background: linear-gradient(
         120deg,
-        #0f172a,
-        #172554
+        #102A43,
+        #1E3A5F
     );
     color: var(--white);
     text-align: center;
@@ -465,12 +461,9 @@ a {
     margin-bottom: 35px;
 }
 
-/* =========================================
-   10. RODAPÉ
-========================================= */
 
 .footer {
-    background-color: #020617;
+    background-color: #0B1F33;
     color: #94a3b8;
     padding: 65px 0 25px;
 }
@@ -518,14 +511,11 @@ a {
 
 .footer-bottom {
     text-align: center;
-    border-top: 1px solid #1e293b;
+    border-top: 1px solid #29445F;
     padding-top: 25px;
     font-size: 0.88rem;
 }
 
-/* =========================================
-   11. RESPONSIVIDADE - TABLETS
-========================================= */
 
 @media (max-width: 1000px) {
 
@@ -557,10 +547,6 @@ a {
     }
 }
 
-/* =========================================
-   12. RESPONSIVIDADE - CELULARES
-========================================= */
-
 @media (max-width: 768px) {
 
     .container {
@@ -583,8 +569,6 @@ a {
         padding: 10px 14px;
         font-size: 0.82rem;
     }
-
-    /* BANNER */
 
     .hero {
         padding: 65px 0;
@@ -621,8 +605,6 @@ a {
         height: 270px;
     }
 
-    /* DIFERENCIAIS E PREÇOS */
-
     .features {
         padding: 50px 0;
     }
@@ -656,8 +638,6 @@ a {
         min-width: 540px;
     }
 
-    /* SERVIÇOS */
-
     .services {
         padding: 65px 0;
     }
@@ -670,8 +650,6 @@ a {
     .section-title {
         font-size: 2rem;
     }
-
-    /* SOBRE */
 
     .about {
         padding: 65px 0;
@@ -690,8 +668,6 @@ a {
         font-size: 2rem;
     }
 
-    /* CONTATO */
-
     .cta-section {
         padding: 65px 20px;
     }
@@ -699,8 +675,6 @@ a {
     .cta-section h2 {
         font-size: 2rem;
     }
-
-    /* RODAPÉ */
 
     .footer-content {
         grid-template-columns: 1fr;
@@ -717,10 +691,6 @@ a {
         align-items: center;
     }
 }
-
-/* =========================================
-   13. CELULARES PEQUENOS
-========================================= */
 
 @media (max-width: 400px) {
 
@@ -812,7 +782,6 @@ a {
     display: block;
 }
 
-/* Imagens dos serviços */
 .service-img {
     width: 100%;
     height: 220px;
@@ -831,5 +800,26 @@ a {
     border-radius: 12px;
 }
 
+.btn-primary {
+    box-shadow: 0 5px 14px rgba(255, 193, 7, 0.22);
+}
 
+.btn-primary:hover {
+    box-shadow: 0 8px 20px rgba(255, 193, 7, 0.30);
+}
 
+.nav-menu a:hover {
+    color: var(--accent-hover);
+}
+
+.feature-card:hover,
+.service-card:hover,
+.precos:hover {
+    border-color: rgba(255, 193, 7, 0.55);
+}
+
+.logo-rgm {
+  width: 50px;        
+  max-width: 100%;     
+  height: auto;        
+}
